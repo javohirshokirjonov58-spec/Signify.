@@ -1,0 +1,6 @@
+{
+  "name": "Signify — Imo-ishora Tilini Matnga Aylantiruvchi Real Vaqt Tizimi",
+  "description": "MediaPipe qo'l va tana nuqtalari asosida statik hamda dinamik imo-ishoralarni real vaqtda matn va nutqqa aylantiruvchi tizim.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
